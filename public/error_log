@@ -1,0 +1,5 @@
+[15-Mar-2026 16:19:09 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.28. in /home2/ioepced1/library.godawari.edu.np/vendor/composer/platform_check.php on line 26
+[19-Mar-2026 02:48:51 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\StudentController::index() in /home2/ioepced1/library.godawari.edu.np/app/Http/Controllers/StudentController.php on line 35
+[26-Mar-2026 01:12:29 UTC] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home2/ioepced1/library.godawari.edu.np/vendor/laravel/framework/src/Illuminate/Hashing/BcryptHasher.php on line 47
+[26-Mar-2026 01:20:33 UTC] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home2/ioepced1/library.godawari.edu.np/vendor/laravel/framework/src/Illuminate/Hashing/BcryptHasher.php on line 47
+[26-Mar-2026 01:21:30 UTC] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home2/ioepced1/library.godawari.edu.np/vendor/laravel/framework/src/Illuminate/Hashing/BcryptHasher.php on line 47
